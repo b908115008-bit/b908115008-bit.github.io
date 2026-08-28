@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="黃慈恩的個人電子名片" />
+  <title>黃慈恩 — Digital Card</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="cursor-glow"></div>
+  <div class="orb orb-one"></div><div class="orb orb-two"></div><div class="orb orb-three"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Angel Huang home"><span>AH</span><i></i></a>
+    <div class="controls">
+      <button class="control-btn language-switch" type="button" aria-label="Switch language"><span>中</span><span>EN</span></button>
+      <button class="control-btn theme-switch" type="button" aria-label="Toggle colour theme"><span class="sun">☼</span><span class="moon">☾</span></button>
+      <button class="menu-btn" type="button" aria-label="Open navigation"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <nav class="mobile-nav"><a href="#about" data-i18n="navAbout">關於我</a><a href="#mood" data-i18n="navMood">今日心情</a><a href="#connect" data-i18n="navConnect">聯絡我</a></nav>
+
+  <main id="home">
+    <section class="hero section">
+      <div class="hero-copy">
+        <p class="eyebrow reveal" data-i18n="eyebrow">✦ HELLO, I'M A PROFESSIONAL RELAXER</p>
+        <h1 class="reveal"><span data-i18n="hello">哈囉，我是</span><strong>黃慈恩</strong><em>Angel<br />Huang</em></h1>
+        <p class="intro reveal" data-i18n="intro">把日子過得鬆鬆軟軟，是我最認真的超能力。<br />歡迎來到我的小小悠閒宇宙。</p>
+        <div class="hero-actions reveal"><a class="pill primary" href="#connect" data-i18n="sayHi">跟我打招呼 <b>↗</b></a><a class="pill ghost" href="#about" data-i18n="discover">探索我的宇宙 ↓</a></div>
+      </div>
+      <div class="hero-art reveal">
+        <div class="star s1">✦</div><div class="star s2">✷</div><div class="star s3">✦</div>
+        <div class="blob-shadow"></div>
+        <div class="portrait-card">
+          <div class="portrait-sun"></div><div class="cloud c1"></div><div class="cloud c2"></div>
+          <div class="sofa"><div class="cushion"></div><div class="sofa-leg l1"></div><div class="sofa-leg l2"></div></div>
+          <div class="angel"><div class="hair"></div><div class="face"><i></i><i></i><b></b></div><div class="body"></div><div class="arm"></div><div class="book">zzz</div></div>
+          <div class="sleep-bubble">z<br /><small>z</small></div>
+        </div>
+        <div class="sticker sticker-one">SLOW<br />LIVING</div><div class="sticker sticker-two">100%<br /><small>chill</small></div>
+      </div>
+      <div class="scroll-note"><span data-i18n="scroll">SCROLL TO UNWIND</span><i></i></div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-label"><span>01</span><span data-i18n="aboutLabel">ABOUT / 關於我</span></div>
+      <div class="about-grid">
+        <h2 class="split-title" data-i18n="aboutTitle">人生太趕了，<br />我選擇慢慢來。</h2>
+        <div class="about-text"><p data-i18n="aboutText">我是慈恩，也可以叫我 Angel。一個對「什麼都不做」很有研究的人。最擅長在週日下午窩進沙發，把世界調成靜音。</p><p class="mono" data-i18n="aboutQuote">“ My pace, my peace. ”</p></div>
+      </div>
+      <div class="marquee"><div><span>睡覺</span> ✷ <span>放空</span> ✷ <span>看電視</span> ✷ <span>SLEEP</span> ✷ <span>DO NOTHING</span> ✷ <span>TV TIME</span> ✷ <span>睡覺</span> ✷ <span>放空</span> ✷</div></div>
+    </section>
+
+    <section class="mood section" id="mood">
+      <div class="section-label"><span>02</span><span data-i18n="moodLabel">MOODBOARD / 悠閒日常</span></div>
+      <div class="mood-heading"><h2 data-i18n="moodTitle">我的生活哲學</h2><p data-i18n="moodSub">一點慢、一點甜，還有很多不設鬧鐘的早晨。</p></div>
+      <div class="mood-grid">
+        <article class="mood-card card-sleep"><span class="card-no">01</span><div class="icon">☾</div><h3 data-i18n="sleepTitle">睡到自然醒</h3><p data-i18n="sleepText">被子是我的安全基地，夢境是最佳旅伴。</p><b>SNOOZE</b></article>
+        <article class="mood-card card-space"><span class="card-no">02</span><div class="icon">◌</div><h3 data-i18n="spaceTitle">放空練習中</h3><p data-i18n="spaceText">盯著天花板，也是一種通往宇宙的方法。</p><b>OFFLINE</b></article>
+        <article class="mood-card card-tv"><span class="card-no">03</span><div class="tv"><div></div><i></i><i></i></div><h3 data-i18n="tvTitle">一集接一集</h3><p data-i18n="tvText">遙控器在手，今天的行程就已排滿。</p><b>PLAY ▶</b></article>
+      </div>
+    </section>
+
+    <section class="facts section">
+      <div class="fact-row"><span class="mono">CURRENT STATUS</span><strong data-i18n="status">正在享受今天的空白</strong><i>✦</i></div>
+      <div class="fact-row"><span class="mono">FAVORITE TIME</span><strong data-i18n="time">賴床的每一分鐘</strong><i>✦</i></div>
+      <div class="fact-row"><span class="mono">LIFE GOAL</span><strong data-i18n="goal">悠閒地度過每一天</strong><i>✦</i></div>
+    </section>
+
+    <section class="connect section" id="connect">
+      <div class="connect-sparkle">✦</div><p class="eyebrow" data-i18n="connectEyebrow">LET'S BE FRIENDS IN THE SLOW LANE</p>
+      <h2 data-i18n="connectTitle">有空的時候，<br /><em>一起發呆吧。</em></h2>
+      <a class="ig-link" href="https://www.instagram.com/Angelahuang0610" target="_blank" rel="noreferrer"><span>IG</span><strong>@Angelahuang0610</strong><b>↗</b></a>
+      <p class="footer-note">© 2024 ANGEL HUANG · MADE WITH <span>☾</span> &amp; DAYDREAMS</p>
+    </section>
+  </main>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
